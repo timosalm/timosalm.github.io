@@ -24,13 +24,14 @@ If you want to get started with AI in Java, check out my [Spring AI course on Sp
 
 # Public Speaking
 
-## 2026
+## 2027
 ### Upcoming
-- Porto Tech Hub Conference 2026, Porto, Portugal - Nov 10, Comparing Agentic AI Frameworks for Java
+- Jfokus, Stockholm - Feb 8-10, Observability Meets AI - Monitoring Spring Apps and AI Agents with the LGTM Stack
 
 ### Past
 
 ## 2026
+- Porto Tech Hub Conference 2026
 - Devoxx Belgium, Antwerp [Recording Session 1](https://www.youtube.com/watch?v=q58Y2tyRdCE) [Recording Session 2](https://www.youtube.com/watch?v=JzFelLDiVJQ)
 - DevTalks Bucharest, Keynote - AI is Now Everyone's Problem. Act Like It!
 - Jfokus, Stockholm [Recording](https://www.youtube.com/watch?v=vcZu7CfOqbg)
