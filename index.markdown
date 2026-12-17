@@ -48,7 +48,7 @@ If you want to get started with AI in Java, check out my [Spring AI course on Sp
 - WeAreDevelopers World Congress 2025
 - VMware Explore Las Vegas
 - JUG Saxony Day 2025
-- Cloud Native Summit 2025
+- Cloud Native Summit Munich 2025
 
 ## 2024
 - Spring I/O 2024 [Recording](https://www.youtube.com/watch?v=yTSnBclhk38)
